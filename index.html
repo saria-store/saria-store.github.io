@@ -311,7 +311,7 @@ footer .flogo{width:92px;box-shadow:0 0 0 2px rgba(241,234,217,.55),0 10px 24px 
 .old{margin-inline-start:8px;font-family:var(--f);font-size:.62em;font-weight:500;color:var(--muted);text-decoration:line-through;opacity:.8}
 .add:disabled{opacity:.35;filter:grayscale(1);cursor:not-allowed;pointer-events:none}
 header .logo img,html[data-theme=night] header .logo img{box-shadow:none}
-#rugs,#padded,#how,#about{content-visibility:auto;contain-intrinsic-size:auto 900px}
+#rugs,#padded,#loyalty,#how,#about{content-visibility:auto;contain-intrinsic-size:auto 900px}
 .lite header{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(244,239,231,.97)}
 html[data-theme=night].lite header{background:rgba(14,27,44,.97)}
 .lite .shade{backdrop-filter:none}
@@ -363,6 +363,38 @@ html.hasbar header{top:30px}
 .wa.mini{padding:10px}
 .wa.mini .wa-t{display:none}
 .lite .free::after,.lite .loy-bar i{animation:none}
+/* v5 */
+.loy-f{margin-top:12px}
+.loy-l{display:block;font-size:13px;font-weight:700;color:var(--navy);margin-bottom:6px}
+.loy-l em{color:#c0392b;font-style:normal}
+.loy-in{width:100%;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--cream2);color:var(--navy);font:600 15px var(--f);text-align:center;letter-spacing:1px;outline:none;transition:border-color .2s,box-shadow .2s}
+.loy-in:focus{border-color:#d6a64f;box-shadow:0 0 0 3px rgba(214,166,79,.25)}
+.loy-f small{display:block;margin-top:5px;font-size:11.5px;color:var(--muted)}
+.loy-cr{display:flex;gap:8px}
+.loy-cr .loy-in{flex:1;min-width:0;text-transform:uppercase}
+.loy-b{flex:0 0 auto;padding:0 20px;border:0;border-radius:12px;background:var(--navy);color:var(--cream);font:700 14.5px var(--f);cursor:pointer;transition:transform .2s,opacity .2s}
+.loy-b:active{transform:scale(.96)}
+.loy.shake{animation:shk .45s}
+@keyframes shk{0%,100%{transform:none}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+.celeb{position:fixed;inset:0;z-index:320;display:grid;place-items:center;padding:20px;background:rgba(10,20,36,.74);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.celeb.on{opacity:1;visibility:visible}
+.celeb-c{position:relative;width:min(92vw,380px);text-align:center;padding:34px 24px 26px;border-radius:26px;color:#f4efe7;background:radial-gradient(circle at 50% -10%,#2b4a6e,#14243a 70%);border:2px solid #d6a64f;box-shadow:0 0 0 6px rgba(214,166,79,.18),0 40px 80px -20px rgba(0,0,0,.7);transform:scale(.88) translateY(20px);transition:transform .5s cubic-bezier(.2,1.3,.3,1)}
+.celeb.on .celeb-c{transform:none}
+.celeb-c::before{content:"";position:absolute;inset:10px;border-radius:19px;border:1px solid rgba(214,166,79,.45);pointer-events:none}
+.celeb-i{width:84px;height:84px;margin:-76px auto 14px;border-radius:50%;display:grid;place-items:center;font-size:42px;background:radial-gradient(circle at 30% 28%,#f8e2a0,#d6a64f);border:3px solid #fff3c4;box-shadow:0 12px 30px -8px rgba(214,166,79,.9);animation:cbob 2.6s ease-in-out infinite}
+@keyframes cbob{50%{transform:translateY(-6px) rotate(-4deg)}}
+.celeb-c h3{font-family:var(--fd);font-size:21px;line-height:1.6;color:#f3d58a;margin-bottom:10px}
+.celeb-c p{font-size:15.5px;line-height:1.9;color:#e9dfc8}
+.celeb-c button{margin-top:20px;padding:11px 38px;border:0;border-radius:99px;background:linear-gradient(135deg,#f6dc95,#d6a64f);color:#3d2a04;font:800 15.5px var(--f);cursor:pointer}
+.cfti{z-index:340}
+.lp-demo{display:flex;align-items:center;justify-content:center;gap:0;margin-top:6px}
+.lp-demo i{display:block;width:clamp(28px,12vw,70px);height:3px;background:linear-gradient(90deg,#d6a64f,#f3d58a)}
+.lp-s{position:relative;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 28%,#f8e2a0,#d6a64f);border:2px solid #b98a32;box-shadow:0 8px 18px -8px rgba(214,166,79,.9);animation:lpp 3.6s ease-in-out infinite}
+.lp-s b{font-family:var(--fd);font-size:21px;color:#1b2a3a}
+.lp-s em{position:absolute;top:-12px;inset-inline-end:-8px;font-style:normal;font-size:19px}
+.lp-demo .lp-s:nth-of-type(2){animation-delay:.5s}.lp-demo .lp-s:nth-of-type(3){animation-delay:1s}
+@keyframes lpp{0%,70%,100%{transform:none}35%{transform:scale(1.1)}}
+.lite .lp-s,.lite .celeb-i{animation:none}
 </style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"سارية ستور","alternateName":["Saria Store","Saria"],"url":"https://saria-store.github.io/","inLanguage":"ar"},{"@context":"https://schema.org","@type":"Store","name":"سارية ستور","alternateName":"Saria Store","url":"https://saria-store.github.io/","logo":"https://saria-store.github.io/logo-saria.png","image":"https://saria-store.github.io/og-saria.jpg","description":"سارية ستور: طقم صلاة محمول (تنورة وغطاء صلاة وشنتة صغيرة) وسجادات صلاة محمولة ومبطنة بألوان متعددة. شحن لجميع المحافظات ودفع عند الاستلام.","telephone":"+963936409850","areaServed":{"@type":"Country","name":"Syria"},"sameAs":["https://www.instagram.com/saria.storee"],"contactPoint":{"@type":"ContactPoint","telephone":"+963936409850","contactType":"customer service","availableLanguage":["Arabic","English"]}},{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Product","name":"طقم صلاة محمول | Portable Prayer Set","description":"تنورة + غطاء صلاة + شنتة صغيرة — Skirt + prayer cover + small bag","image":["https://saria-store.github.io/portable-prayer-set-pink.webp","https://saria-store.github.io/portable-prayer-set-teal.webp","https://saria-store.github.io/portable-prayer-set-sky-blue.webp","https://saria-store.github.io/portable-prayer-set-slate-blue.webp","https://saria-store.github.io/portable-prayer-set-mint.webp","https://saria-store.github.io/portable-prayer-set-sage.webp","https://saria-store.github.io/portable-prayer-set-olive.webp","https://saria-store.github.io/portable-prayer-set-beige.webp","https://saria-store.github.io/portable-prayer-set-dusty-rose.webp","https://saria-store.github.io/portable-prayer-set-fuchsia.webp","https://saria-store.github.io/portable-prayer-set-burgundy.webp","https://saria-store.github.io/portable-prayer-set-lavender.webp"],"brand":{"@type":"Brand","name":"سارية ستور"},"url":"https://saria-store.github.io/#sets","offers":{"@type":"Offer","url":"https://saria-store.github.io/#sets","priceCurrency":"SYP","price":"1400","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","areaServed":"SY"}}},{"@type":"ListItem","position":2,"item":{"@type":"Product","name":"طقم صلاة محمول كامل | Complete Portable Prayer Set","description":"تنورة + غطاء صلاة + شنتة صغيرة + سجادة صلاة — Skirt + prayer cover + small bag + prayer rug","image":["https://saria-store.github.io/complete-portable-prayer-set-burgundy.webp","https://saria-store.github.io/complete-portable-prayer-set-turquoise.webp","https://saria-store.github.io/complete-portable-prayer-set-violet.webp","https://saria-store.github.io/complete-portable-prayer-set-blue.webp"],"brand":{"@type":"Brand","name":"سارية ستور"},"url":"https://saria-store.github.io/#sets","offers":{"@type":"Offer","url":"https://saria-store.github.io/#sets","priceCurrency":"SYP","price":"2200","availability":"https://schema.org/OutOfStock","itemCondition":"https://schema.org/NewCondition","areaServed":"SY"}}},{"@type":"ListItem","position":3,"item":{"@type":"Product","name":"طقم صلاة محمول كامل — موديل 2 | Complete Portable Prayer Set — Model 2","description":"تنورة + غطاء صلاة + شنتة صغيرة + سجادة صلاة — Skirt + prayer cover + small bag + prayer rug","image":["https://saria-store.github.io/complete-portable-prayer-set-model2-blue.webp","https://saria-store.github.io/complete-portable-prayer-set-model2-green.webp","https://saria-store.github.io/complete-portable-prayer-set-model2-pink.webp"],"brand":{"@type":"Brand","name":"سارية ستور"},"url":"https://saria-store.github.io/#sets","offers":{"@type":"Offer","url":"https://saria-store.github.io/#sets","priceCurrency":"SYP","price":"2000","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","areaServed":"SY"}}},{"@type":"ListItem","position":4,"item":{"@type":"Product","name":"سجادة صلاة محمولة | Portable Prayer Rug","description":"سجادة بنقشة إسلامية أنيقة، تُطوى بحجم صغير وتُعلّق بكليب — Elegant Islamic-pattern rug that rolls up small and clips on","image":["https://saria-store.github.io/portable-prayer-rug-crimson.webp","https://saria-store.github.io/portable-prayer-rug-emerald.webp","https://saria-store.github.io/portable-prayer-rug-violet.webp"],"brand":{"@type":"Brand","name":"سارية ستور"},"url":"https://saria-store.github.io/#rugs","offers":{"@type":"Offer","url":"https://saria-store.github.io/#rugs","priceCurrency":"SYP","price":"900","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","areaServed":"SY"}}},{"@type":"ListItem","position":5,"item":{"@type":"Product","name":"سجادة صلاة محمولة وردات | Portable Prayer Rug — Floral","description":"نقشة ورود ناعمة ومحراب أنيق، تُطوى وتُعلّق بكليب — Soft floral print with an elegant mihrab, rolls up and clips on","image":["https://saria-store.github.io/portable-prayer-rug-floral-fuchsia-pink.webp","https://saria-store.github.io/portable-prayer-rug-floral-coral-olive.webp","https://saria-store.github.io/portable-prayer-rug-floral-blue.webp"],"brand":{"@type":"Brand","name":"سارية ستور"},"url":"https://saria-store.github.io/#rugs","offers":{"@type":"Offer","url":"https://saria-store.github.io/#rugs","priceCurrency":"SYP","price":"1000","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","areaServed":"SY"}}},{"@type":"ListItem","position":6,"item":{"@type":"Product","name":"سجادة صلاة مبطنة | Padded Prayer Rug","description":"مبطنة بنسيج ناعم وأطراف مهدّبة، بنقشة محراب زخرفية — Soft padded weave, fringed edges, ornate mihrab design","image":["https://saria-store.github.io/padded-prayer-rug-red.webp","https://saria-store.github.io/padded-prayer-rug-fuchsia.webp","https://saria-store.github.io/padded-prayer-rug-gray.webp","https://saria-store.github.io/padded-prayer-rug-olive.webp"],"brand":{"@type":"Brand","name":"سارية ستور"},"url":"https://saria-store.github.io/#padded","offers":{"@type":"Offer","url":"https://saria-store.github.io/#padded","priceCurrency":"SYP","price":"1200","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","areaServed":"SY"}}},{"@type":"ListItem","position":7,"item":{"@type":"Product","name":"سجادة صلاة مبطنة بنقشة الوردة | Padded Prayer Rug — Rosette","description":"وردة مركزية بزخارف نباتية دقيقة وأطراف مهدّبة — Central rosette with fine floral ornament and fringed edges","image":["https://saria-store.github.io/padded-prayer-rug-rosette-green.webp","https://saria-store.github.io/padded-prayer-rug-rosette-brown.webp","https://saria-store.github.io/padded-prayer-rug-rosette-sage.webp","https://saria-store.github.io/padded-prayer-rug-rosette-light-beige.webp","https://saria-store.github.io/padded-prayer-rug-rosette-mustard.webp"],"brand":{"@type":"Brand","name":"سارية ستور"},"url":"https://saria-store.github.io/#padded","offers":{"@type":"Offer","url":"https://saria-store.github.io/#padded","priceCurrency":"SYP","price":"1200","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition","areaServed":"SY"}}}]}]</script>
 </head>
@@ -437,6 +469,13 @@ html.hasbar header{top:30px}
  <div class="grid" id="gridPadded"><article class="card rv" data-pid="9" style="--i:0;--t:#f5dcd9"><div class="art tall"><span class="tag">جديد</span><span class="sold">نفذت الكمية<small>Sold out</small></span><img class="pimg" src="padded-prayer-rug-red.webp" alt="سجادة صلاة مبطنة — أحمر" width="620" height="430" decoding="async" loading="lazy"></div><div class="inf"><h3>سجادة صلاة مبطنة<span class="en">Padded Prayer Rug</span></h3><div class="d">مبطنة بنسيج ناعم وأطراف مهدّبة، بنقشة محراب زخرفية<span class="en">Soft padded weave, fringed edges, ornate mihrab design</span></div><div class="dots" role="group" aria-label="الألوان"><button type="button" data-c="0" aria-pressed="true" aria-label="أحمر / Red" title="أحمر" style="--d:linear-gradient(135deg,#d0302b 50%,#7b1d22 50%)"></button><button type="button" data-c="1" aria-pressed="false" aria-label="فوشيا / Fuchsia" title="فوشيا" style="--d:linear-gradient(135deg,#c24a8f 50%,#6d1f43 50%)"></button><button type="button" data-c="2" class="out" aria-pressed="false" aria-label="رمادي / Gray" title="رمادي" style="--d:linear-gradient(135deg,#9aa3a6 50%,#4a4f52 50%)"></button><button type="button" data-c="3" aria-pressed="false" aria-label="زيتي / Olive" title="زيتي" style="--d:linear-gradient(135deg,#6a6d2e 50%,#2e3320 50%)"></button></div><div class="cname" data-cn>اللون: أحمر<span class="en">Color: Red</span></div><div class="bar"><div class="pbox"><div class="price">1،200 ل.س جديدة<s class="old">1،400 ل.س جديدة</s></div><span class="free">توصيل مجاني 🚚</span></div><button class="add" type="button" data-add="9" aria-label="أضف سجادة صلاة مبطنة للسلة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="card rv" data-pid="10" style="--i:1;--t:#e3ebd6"><div class="art tall"><span class="tag">جديد</span><span class="sold">نفذت الكمية<small>Sold out</small></span><img class="pimg" src="padded-prayer-rug-rosette-green.webp" alt="سجادة صلاة مبطنة بنقشة الوردة — أخضر" width="620" height="430" decoding="async" loading="lazy"></div><div class="inf"><h3>سجادة صلاة مبطنة بنقشة الوردة<span class="en">Padded Prayer Rug — Rosette</span></h3><div class="d">وردة مركزية بزخارف نباتية دقيقة وأطراف مهدّبة<span class="en">Central rosette with fine floral ornament and fringed edges</span></div><div class="dots" role="group" aria-label="الألوان"><button type="button" data-c="0" aria-pressed="true" aria-label="أخضر / Green" title="أخضر" style="--d:linear-gradient(135deg,#6a8f2f 50%,#2f4a18 50%)"></button><button type="button" data-c="1" aria-pressed="false" aria-label="بني / Brown" title="بني" style="--d:linear-gradient(135deg,#a56a2c 50%,#4a2f17 50%)"></button><button type="button" data-c="2" aria-pressed="false" aria-label="أخضر فاتح / Sage" title="أخضر فاتح" style="--d:linear-gradient(135deg,#b9c8ad 50%,#6b7a5e 50%)"></button><button type="button" data-c="3" class="out" aria-pressed="false" aria-label="بيج فاتح / Light Beige" title="بيج فاتح" style="--d:linear-gradient(135deg,#efe6d2 50%,#b9a78a 50%)"></button><button type="button" data-c="4" class="out" aria-pressed="false" aria-label="خردلي / Mustard" title="خردلي" style="--d:linear-gradient(135deg,#c99a3b 50%,#6f6a2e 50%)"></button></div><div class="cname" data-cn>اللون: أخضر<span class="en">Color: Green</span></div><div class="bar"><div class="pbox"><div class="price">1،200 ل.س جديدة<s class="old">1،400 ل.س جديدة</s></div></div><button class="add" type="button" data-add="10" aria-label="أضف سجادة صلاة مبطنة بنقشة الوردة للسلة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article></div>
 </div></section>
 
+<!-- برنامج الولاء -->
+<section id="loyalty"><div class="wrap">
+ <div class="sec-h rv"><h2>برنامج ولاء سارية</h2><div class="h-en">Saria Loyalty Program</div><div class="line"></div>
+ <p>اطلب من المتجر، وعند استلام كل طلب سنرسل لك كود تفعيل خاص برقمك.. اجمع 3 نقاط في بطاقتك واحصل على هدية مجانية أو خصم خاص يحدده لك فريقنا!<span class="en">Order from the store, and after each delivery we'll send you an activation code tied to your number. Collect 3 stamps and get a free gift or a special discount chosen by our team!</span></p></div>
+ <div class="lp-demo" aria-hidden="true"><span class="lp-s"><b>1</b></span><i></i><span class="lp-s"><b>2</b></span><i></i><span class="lp-s g"><b>3</b><em>🎁</em></span></div>
+</div></section>
+
 <section id="how"><div class="wrap">
  <div class="sec-h rv"><h2>ثلاث خطوات ويصلكِ الطلب</h2><div class="h-en">Three steps and your order arrives</div><div class="line"></div></div>
  <div class="steps">
@@ -465,6 +504,7 @@ html.hasbar header{top:30px}
 
 <div class="loybar" id="loybar" role="button" tabindex="0" aria-label="بطاقة الولاء"></div>
 <div class="lmsg" id="lmsg" role="status"><div class="lm-t"></div></div>
+<div class="celeb" id="celeb" role="dialog" aria-modal="true" aria-labelledby="celebT"><div class="celeb-c"><div class="celeb-i" aria-hidden="true">🎁</div><h3 id="celebT">مبارك! اكتملت بطاقة الولاء الخاصة بك (3 من 3 نقاط)</h3><p>سيتواصل معك صاحب المتجر عبر واتساب لإبلاغك بهديتك المجانية أو تفعيل خصمك الخاص في طلبك القادم!</p><button type="button" id="celebX">حسناً</button></div></div>
 <canvas class="cfti" id="cfti" aria-hidden="true"></canvas>
 
 <!-- السلة -->
@@ -664,53 +704,81 @@ document.getElementById("openCart").onclick=function(){drawer.classList.add("on"
 function closeD(){drawer.classList.remove("on");document.body.style.overflow=""}
 document.getElementById("closeCart").onclick=closeD;
 document.getElementById("shade").onclick=closeD;
-/* ===== بطاقة الولاء (تفعيل يدوي عبر روابط تأكيد فقط) ===== */
-var WA_EMOJI=true; /* غيّريها إلى false لإزالة الإيموجي من رسائل واتساب */
+/* ===== بطاقة الولاء: كود تفعيل محمي برقم هاتف العميل ===== */
+var WA_EMOJI=false; /* false = بدون إيموجي في رسائل واتساب */
 function em(x){return WA_EMOJI?x:""}
-var STK_KEY="saria_stamps",memStamps=0;
-function getStamps(){var v=NaN;try{v=parseInt(localStorage.getItem(STK_KEY),10)}catch(e){v=memStamps}if(isNaN(v)||v<0)v=0;return v>3?3:v}
-function setStamps(n){memStamps=n;try{localStorage.setItem(STK_KEY,String(n))}catch(e){}}
+var STK_KEY="saria_stamps",PH_KEY="saria_phone",CY_KEY="saria_cycle",mem={s:0,p:"",c:1};
+function rd(k,m){try{var v=localStorage.getItem(k);if(v!==null)return v}catch(e){}return mem[m]}
+function wr(k,v,m){mem[m]=v;try{localStorage.setItem(k,String(v))}catch(e){}}
+function getStamps(){var v=parseInt(rd(STK_KEY,"s"),10);if(isNaN(v)||v<0)v=0;return v>3?3:v}
+function setStamps(n){wr(STK_KEY,n,"s")}
+function getCycle(){var v=parseInt(rd(CY_KEY,"c"),10);return isNaN(v)||v<1?1:v}
+function getPhone(){return String(rd(PH_KEY,"p")||"")}
+function latin(t){return String(t).replace(/[٠-٩]/g,function(d){return d.charCodeAt(0)-1632}).replace(/[۰-۹]/g,function(d){return d.charCodeAt(0)-1776})}
+function phoneDigits(t){return latin(t).replace(/\D/g,"")}
+function phoneOK(t){return phoneDigits(t).length>=8}
+function last4(t){return phoneDigits(t).slice(-4)}
 var loy=document.getElementById("loy"),loybar=document.getElementById("loybar"),lm=document.getElementById("lmsg"),lmT;
-var LMSG={1:"مبارك! تم تفعيل النقطة الأولى (1/3) في بطاقة ولاء سارية ✨",2:"رائع! تم تفعيل النقطة الثانية (2/3).. بقي طلب واحد فقط لتربح هديتك المجانية! 🎁",3:"🎉 مبروك! اكتملت بطاقة الولاء (3/3) — هديتك المجانية مفعّلة تلقائياً لطلبك القادم 🎁"};
-var THANKS="شكراً لطلبك ✨ بعد استلامك للطلب ستصلك رسالة لتفعيل نقطتك في بطاقة الولاء 🎁";
+var LMSG={1:"مبارك! تم تفعيل النقطة الأولى (1/3) في بطاقة ولاء سارية ✨",2:"رائع! تم تفعيل النقطة الثانية (2/3).. بقي طلب واحد فقط لتربح هديتك المجانية! 🎁"};
+var THANKS="شكراً لطلبك ✨ بعد استلامك للطلب سنرسل لك كود تفعيل نقطتك في بطاقة الولاء 🎁";
 function showMsg(t,ms){lm.querySelector(".lm-t").textContent=t;lm.classList.add("on");clearTimeout(lmT);lmT=setTimeout(function(){lm.classList.remove("on")},ms||5200)}
 lm.onclick=function(){lm.classList.remove("on")};
 function pv(n){return n>=2?(n-1)/2:0}
+function escA(t){return String(t).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;")}
 function renderLoyalty(lit,prev){
  var n=getStamps(),from=(prev==null?n:prev);
  document.documentElement.classList.toggle("hasbar",n>=1);
  var st="";for(var k=1;k<=3;k++){st+='<span class="stamp'+(n>=k?" on":"")+(lit===k?" lit":"")+'">'+k+(k===3?'<span class="gf" aria-hidden="true">🎁</span>':"")+"</span>"}
- loy.innerHTML='<div class="loy-t"><b>بطاقة ولاء سارية</b><small>Saria Loyalty Card</small></div><div class="loy-row" style="--p:'+pv(from)+'"><i class="loy-fill"></i>'+st+'</div><div class="loy-bar" style="--s:'+from+'"><i></i></div><div class="loy-n"><span>تُفعَّل كل نقطة بعد استلام طلبك</span><b>'+n+' / 3</b></div>';
+ loy.innerHTML='<div class="loy-t"><b>بطاقة ولاء سارية</b><small>Saria Loyalty Card</small></div><div class="loy-row" style="--p:'+pv(from)+'"><i class="loy-fill"></i>'+st+'</div><div class="loy-bar" style="--s:'+from+'"><i></i></div><div class="loy-n"><span>كود التفعيل يصلك على واتساب بعد استلام كل طلب</span><b>'+n+' / 3</b></div>'
+ +'<div class="loy-f"><label class="loy-l" for="phone">رقم هاتفك (واتساب) <em>*</em></label><input class="loy-in" id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09XXXXXXXX" dir="ltr" value="'+escA(getPhone())+'"><small>الكود مربوط برقمك ولا يعمل لغيرك</small></div>'
+ +'<div class="loy-f"><label class="loy-l" for="code">أدخل كود النقطة</label><div class="loy-cr"><input class="loy-in" id="code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="S1-4567" dir="ltr"><button type="button" class="loy-b" id="codeGo">تفعيل</button></div></div>';
  if(from!==n)setTimeout(function(){var r=loy.querySelector(".loy-row"),b=loy.querySelector(".loy-bar");if(r)r.style.setProperty("--p",pv(n));if(b)b.style.setProperty("--s",n)},80);
  var d3="";for(var j=1;j<=3;j++)d3+='<i class="'+(n>=j?"on":"")+'"></i>';
  loybar.innerHTML='<span aria-hidden="true">🎁</span> بطاقة الولاء <span class="d3">'+d3+"</span> <b>"+n+"/3</b>";
 }
 function openD(){drawer.classList.add("on");document.body.style.overflow="hidden"}
 loybar.onclick=openD;loybar.onkeydown=function(e){if(e.key==="Enter")openD()};
+loy.addEventListener("input",function(e){if(e.target.id==="phone")wr(PH_KEY,e.target.value.replace(/[^\d+\s\-٠-٩۰-۹]/g,""),"p")});
+loy.addEventListener("click",function(e){if(e.target.id==="codeGo")redeem(document.getElementById("code").value)});
+loy.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.id==="code"){e.preventDefault();redeem(e.target.value)}});
+function bad(t){showMsg(t,4600);loy.classList.remove("shake");void loy.offsetWidth;loy.classList.add("shake")}
+function redeem(raw){
+ var ph=getPhone();
+ if(!phoneOK(ph)){bad("سجّل رقم هاتفك (واتساب) أولاً في الحقل أعلاه");var p=document.getElementById("phone");if(p)p.focus();return}
+ var t=latin(raw).toUpperCase().replace(/\s+/g,"").replace(/[\u2010-\u2015\u2212]/g,"-");
+ var m=t.match(/^S([1-3])-(\d{4})(?:-(\d{1,2}))?$/);
+ if(!m){bad("الكود غير صحيح — اكتبه بهذه الصيغة: S1-4567");return}
+ if(m[2]!==last4(ph)){bad("هذا الكود مخصص لصاحب الطلب فقط");return}
+ var c=m[3]?parseInt(m[3],10):1;
+ if(c!==getCycle()){bad("هذا الكود تابع لدورة سابقة أو غير صالح");return}
+ var n=parseInt(m[1],10),cur=getStamps();
+ if(n<=cur){bad("تم استخدام هذا الكود مسبقاً");return}
+ if(n>cur+1){bad("فعّل النقاط بالتسلسل: أدخل كود النقطة "+(cur+1)+" أولاً");return}
+ activate(n)
+}
 function confetti(){if(RM)return;var cv=document.getElementById("cfti"),cx=cv.getContext("2d"),W=cv.width=innerWidth,H=cv.height=innerHeight,C=["#d6a64f","#f3d58a","#b98a32","#fff3c4","#e9c46a"],P=[];
- for(var i=0;i<90;i++)P.push({x:W/2+(Math.random()-.5)*W*.5,y:H*.4,vx:(Math.random()-.5)*9,vy:-(4+Math.random()*9),s:5+Math.random()*7,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:C[i%5]});
- var t0=performance.now();(function f(t){var e=t-t0;cx.clearRect(0,0,W,H);P.forEach(function(p){p.vy+=.22;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.globalAlpha=Math.max(0,1-e/2800);cx.fillRect(-p.s/2,-p.s/3,p.s,p.s*.6);cx.restore()});if(e<2800)requestAnimationFrame(f);else cx.clearRect(0,0,W,H)})(t0)}
-function activate(n){var prev=getStamps();setStamps(n);openD();renderLoyalty(n,prev);setTimeout(function(){showMsg(LMSG[n],n===3?7500:6200)},700);if(n===3)setTimeout(confetti,600)}
+ for(var i=0;i<110;i++)P.push({x:W/2+(Math.random()-.5)*W*.55,y:H*.42,vx:(Math.random()-.5)*10,vy:-(4+Math.random()*10),s:5+Math.random()*7,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:C[i%5]});
+ var t0=performance.now();(function f(t){var e=t-t0;cx.clearRect(0,0,W,H);P.forEach(function(p){p.vy+=.22;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.globalAlpha=Math.max(0,1-e/3200);cx.fillRect(-p.s/2,-p.s/3,p.s,p.s*.6);cx.restore()});if(e<3200)requestAnimationFrame(f);else cx.clearRect(0,0,W,H)})(t0)}
+var celeb=document.getElementById("celeb");
+function celebrate(){celeb.classList.add("on");confetti()}
+document.getElementById("celebX").onclick=function(){celeb.classList.remove("on")};
+celeb.onclick=function(e){if(e.target===celeb)celeb.classList.remove("on")};
+function activate(n){var prev=getStamps();setStamps(n);renderLoyalty(n,prev);
+ if(n===3)setTimeout(celebrate,900);else setTimeout(function(){showMsg(LMSG[n],6200)},700)}
 renderLoyalty();
-/* روابط التأكيد: ?stamp=1 ثم 2 ثم 3 (بالتسلسل فقط) */
-setTimeout(function(){var u,raw;try{u=new URL(location.href);raw=u.searchParams.get("stamp")}catch(e){return}
- if(raw===null)return;
- u.searchParams.delete("stamp");try{history.replaceState(null,"",u.pathname+u.search+u.hash)}catch(e){}
- var n=parseInt(raw,10);if(!(n>=1&&n<=3))return;
- var cur=getStamps();
- if(cur===n-1)activate(n);
- else if(cur>=n){openD();showMsg("هذه النقطة مفعّلة مسبقاً في بطاقتك ✓",4200)}
- else showMsg("هذا الرابط غير صالح لبطاقتك حالياً",4200)
-},900);
+/* الروابط القديمة ?stamp= لم تعد تفعّل شيئاً */
+setTimeout(function(){try{var u=new URL(location.href);if(u.searchParams.has("stamp")){u.searchParams.delete("stamp");history.replaceState(null,"",u.pathname+u.search+u.hash);openD();showMsg("تغيّرت آلية التفعيل: أدخل كود النقطة داخل بطاقة الولاء في السلة",5600)}}catch(e){}},900);
 
 document.getElementById("sendBtn").onclick=function(){
  if(!cart.length){say("سلتك فارغة — أضف منتجاً أولاً ✨");return}
+ var ph=getPhone();
+ if(!phoneOK(ph)){bad("أدخل رقم هاتفك (واتساب) أولاً — مطلوب لإتمام الطلب وربط نقاطك");var p=document.getElementById("phone");if(p){p.scrollIntoView({block:"center"});p.focus()}return}
  var lines=cart.map(function(i){return "• "+i.name+" ("+i.color+") ×"+i.qty+" = "+fmt(i.price*i.qty)});
  var free=cart.some(function(i){return FREE_IDS.indexOf(i.id)>-1});
  var st=getStamps(),reward=st>=3;
  var loyLine=reward?em("🎁🎉 ")+"عميل مميز (اكتملت بطاقة الولاء 3/3 نقاط) — يستحق هديته المجانية مع هذا الطلب!":em("🎫 ")+"رصيد بطاقة الولاء الحالي: ("+st+" من 3 نقاط)";
- var msg="السلام عليكم سارية\nأودّ إتمام هذا الطلب:\n"+lines.join("\n")+"\nالمجموع: "+fmt(total())+"\n"+(free?"التوصيل: مجاني"+em(" 🚚"):"التوصيل: يُحدد حسب المحافظة")+"\n\n"+loyLine;
- if(reward){setStamps(0);renderLoyalty()}
+ var msg="السلام عليكم سارية\nأودّ إتمام هذا الطلب:\n"+lines.join("\n")+"\nالمجموع: "+fmt(total())+"\n"+(free?"التوصيل: مجاني"+em(" 🚚"):"التوصيل: يُحدد حسب المحافظة")+"\nرقم هاتفي: "+phoneDigits(ph)+"\n\n"+loyLine;
+ if(reward){setStamps(0);wr(CY_KEY,getCycle()+1,"c");renderLoyalty()}
  showMsg(THANKS,9000);
  setTimeout(function(){location.href="https://wa.me/"+WA_NUM+"?text="+encodeURIComponent(msg)},1300);
 };
